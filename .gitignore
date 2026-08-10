@@ -1,0 +1,24 @@
+# conda环境
+env/
+venv/
+
+# python缓存
+__pycache__/
+*.pyc
+
+# 模型权重、大数据集
+*.pth
+*.pt
+datasets/
+
+# IDE配置
+.idea/
+.vscode/
+*.iml
+
+# 日志输出
+logs/
+runs/
+
+# 系统文件
+.DS_Store
